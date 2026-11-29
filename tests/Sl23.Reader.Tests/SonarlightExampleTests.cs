@@ -52,19 +52,25 @@ public class SonarlightExampleTests
 
     /// <summary>
     /// The path of the whole example file <paramref name="name"/> in the folder that
-    /// <see cref="ExamplesFolderVariable"/> holds as <paramref name="folder"/>, or null when the variable is not set.
+    /// <see cref="ExamplesFolderVariable"/> holds as <paramref name="folder"/>, or null when the variable is not set
+    /// or holds only white space.
     /// A set variable whose folder lacks the file, or whose file is not the pinned one, fails the test.
     /// </summary>
     internal static string? LocateWholeExample(string? folder, string name, string sha256)
     {
-        if (string.IsNullOrEmpty(folder))
+        if (string.IsNullOrWhiteSpace(folder))
         {
             return null;
         }
 
         var path = Path.Combine(folder, name);
         Assert.True(File.Exists(path), $"{ExamplesFolderVariable} is set, but its folder does not hold {name}.");
-        Assert.Equal(sha256, Sha256Of(path));
+        var actual = Sha256Of(path);
+        if (actual != sha256)
+        {
+            Assert.Fail($"{name} in {ExamplesFolderVariable} is not the pinned example file: its SHA-256 is {actual}, expected {sha256}.");
+        }
+
         return path;
     }
 
@@ -156,6 +162,7 @@ public class SonarlightExampleTests
         Assert.Equal(10_250, inventory.FrameCount);
         Assert.Equal(new Dictionary<long, long> { [128] = 5_124, [168] = 5_126 }, inventory.Layouts);
         Assert.Equal(new Dictionary<ushort, long> { [0] = 1_281, [1] = 1_281, [2] = 1_282, [5] = 1_282, [7] = 2_562, [8] = 2_562 }, FramesPerChannel(inventory));
+        AssertShortHeadersOnChannels7And8Only(inventory);
         AssertFramingHolds(inventory);
     }
 }
