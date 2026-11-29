@@ -26,6 +26,7 @@ All notable changes to sl23-cs-reader are documented here.
 - 2026-11-24: Adam's runs of the analyser on his own SL2 and SL3 files, the second a debug run from VS Code, recorded as completed successfully; CS23-18 now waits only for the operating system (#42).
 - 2026-11-24: CS23-18 done: Adam ran the VS Code entry on his Windows 11 machine, and it built and ran (#43).
 - 2026-11-24: the decision that further analysis of SL2/SL3 files moves to fomo-f (its PBI-3.9) recorded; no further cut here (#44).
+- 2026-11-29: the whole-example tests name the file when its SHA-256 differs, treat a white-space-only `SL23_SONARLIGHT_EXAMPLES` as not set, and assert that the 128-byte SL3 headers are on channels 7 and 8 only (CS23-16, second and third bullets, #45).
 
 ## Project created
 
