@@ -1,7 +1,10 @@
 <!--
-The format of this file (Process P-9 § 6). It has the title "# Status
+How to keep this file: product-office Process P-9 § 6.
+-->
 
-Last update: 2026-11-29
+# Status
+
+Last update: 2026-12-24
 
 ## Phase
 Parked (Adam, 2026-11-29). The first cut is built: the SL2 and SL3 readers, the inventory with the nine health checks, the text and JSON reports and `sl23-cs-reader inventory`, with the design's expected figures on the two whole public sonarlight example files. The design is the specification, [`docs/SPEC.md`](https://github.com/factoincognito/sl23-cs-reader/blob/main/docs/SPEC.md).
