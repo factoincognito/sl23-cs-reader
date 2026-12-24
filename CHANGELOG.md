@@ -31,6 +31,7 @@ All notable changes to sl23-cs-reader are documented here.
 - 2026-11-29: the project parked (#46).
 - 2026-12-24: the changelog names the merged PRs it left out (#1, #13, #36, #37 and #46); `STATUS.md` has its title and the end of its comment again, which #46 had cut off, so that GitHub showed an empty page (#47).
 - 2026-12-24: the project follows the Rules in the product office; its own copy of them, `rules/`, and the check of that copy in CI are gone (#48).
+- 2026-12-24: the product office's central scripts check and merge the pull requests of this repository (product-office PO-242). The workflows `review.yml` and `changelog.yml`, which commented on pull requests, are gone; a test lets no workflow do so; the pull request template has the parts that the scripts ask for (#49).
 
 ## Project created
 
