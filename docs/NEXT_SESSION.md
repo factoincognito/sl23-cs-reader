@@ -1,6 +1,6 @@
 # sl23-cs-reader — Next Session Planning
 
-**Last Updated:** 2026-11-23
+**Last Updated:** 2026-12-24
 **Author:** Clead (Tech Owner)
 **Purpose:** Staging area for reasoning, revised assumptions, and plan-adaptation thoughts that aren't yet mature enough to be a PBI, a decision, a strategy update, or a vision-doc change. Complements `docs/BACKLOG.md` — it does not replace it. Discrete, scoped, actionable work belongs in the backlog as a PBI, not here.
 
@@ -10,7 +10,7 @@
 
 ## Current situation summary
 
-Project just bootstrapped from the template. Nothing staged yet.
+The project is parked (`STATUS.md`). Nothing staged.
 
 ---
 
