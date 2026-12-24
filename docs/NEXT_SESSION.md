@@ -2,9 +2,7 @@
 
 **Last Updated:** 2026-12-24
 **Author:** Clead (Tech Owner)
-**Purpose:** Staging area for reasoning, revised assumptions, and plan-adaptation thoughts that aren't yet mature enough to be a PBI, a decision, a strategy update, or a vision-doc change. Complements `docs/BACKLOG.md` — it does not replace it. Discrete, scoped, actionable work belongs in the backlog as a PBI, not here.
-
-**The rule that keeps this useful, not a junk drawer:** Process P-1 § 4 (3) and Process P-8 § 4 of the Rules in `rules/`. It is not a substitute for the backlog — it's where things live before they're ready to become backlog items.
+**Purpose:** Staging area for reasoning, revised assumptions, and plan-adaptation thoughts that aren't yet mature enough to be a PBI, a decision, a strategy update, or a vision-doc change. Complements `docs/BACKLOG.md` — it does not replace it. Discrete, scoped, actionable work belongs in the backlog as a PBI, not here. How it is read and kept: product-office Process P-1 § 4 (3), P-8 § 4 and P-9 § 1 (2).
 
 ---
 

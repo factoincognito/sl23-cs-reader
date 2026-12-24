@@ -1,7 +1,8 @@
 # Third-party notices
 
-Third-party material this project uses or draws on, as
-`rules/policies/third-party-ip.md` requires (rule 5 and the merge gate).
+Third-party material this project uses or draws on, as the policy on
+third-party code and IP requires (`policies/third-party-ip.md` in
+`factoincognito/product-office`, rule 5 and the merge gate).
 The only third-party files copied into this repository are the test data
 under "Test data" below.
 
